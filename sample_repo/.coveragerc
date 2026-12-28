@@ -1,0 +1,3 @@
+[run]
+source = app
+dynamic_context = test_function
